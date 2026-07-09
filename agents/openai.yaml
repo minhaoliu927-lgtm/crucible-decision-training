@@ -1,0 +1,7 @@
+interface:
+  display_name: "Crucible Decision Training"
+  short_description: "Local Crucible trading discipline gateway."
+  default_prompt: "Use $crucible-decision-training to review this trade or prepare a constrained pre-trade decision with my local Crucible."
+
+policy:
+  allow_implicit_invocation: true
